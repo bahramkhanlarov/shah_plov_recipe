@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shah Plov – National Dish of Azerbaijan</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>Shah Plov</h1>
+        <p class="subtitle">The National Dish of Azerbaijan</p>
+        <button onclick="scrollToIngredients()">Jump to Ingredients</button>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <img src="images/shah-plov.jpg" alt="Shah Plov Azerbaijani dish" />
+
+
+
+            <p>
+                <strong>Shah Plov</strong> (also known as <em>Shah Pilaf</em>) is one of the most
+                iconic dishes of Azerbaijani cuisine. Traditionally prepared for weddings
+                and celebrations, it is baked inside a golden lavash crust and filled with
+                fragrant rice, tender meat, dried fruits, and aromatic spices.
+            </p>
+        </section>
+
+        <section id="ingredients">
+            <h2>Ingredients</h2>
+
+            <div class="ingredients-group">
+                <h3>For the Rice</h3>
+                <ul>
+                    <li>Basmati rice</li>
+                    <li>Saffron threads</li>
+                    <li>Butter</li>
+                    <li>Salt</li>
+                </ul>
+            </div>
+
+            <div class="ingredients-group">
+                <h3>For the Meat Filling</h3>
+                <ul>
+                    <li>Lamb or beef (small cubes)</li>
+                    <li>Onions</li>
+                    <li>Chestnuts</li>
+                    <li>Dried fruits (apricots, raisins)</li>
+                    <li>Spices (black pepper, turmeric)</li>
+                </ul>
+            </div>
+
+            <div class="ingredients-group">
+                <h3>For the Crust</h3>
+                <ul>
+                    <li>Thin lavash bread</li>
+                    <li>Melted butter</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="instructions">
+            <h2>Cooking Instructions (Summary)</h2>
+            <ol>
+                <li>Rinse and partially cook the rice until just tender.</li>
+                <li>Cook the meat with onions, spices, chestnuts, and dried fruits.</li>
+                <li>Line a pot with buttered lavash, letting the edges hang over.</li>
+                <li>Layer rice and meat filling inside the crust.</li>
+                <li>Fold the lavash over the top and bake until golden.</li>
+                <li>Turn upside down before serving for a dramatic presentation.</li>
+            </ol>
+
+            <button id="tipsBtn">Show Cooking Tips</button>
+            <div id="tipsBox" class="hidden">
+                <ul>
+                    <li>Use real saffron for authentic flavor and color.</li>
+                    <li>Do not overcook the rice before baking.</li>
+                    <li>Brush generously with butter for a crispy crust.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© Azerbaijani Cuisine – Shah Plov</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
