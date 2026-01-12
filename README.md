@@ -29,3 +29,24 @@ https://bahramkhanlarov.github.io/shah_plov_recipe/
 
 ## 📁 Project Structure
 
+shah_plov_recipe/
+├── index.html
+├── style.css
+├── script.js
+└── images/
+└── shah-plov.jpg
+
+
+## 🎯 Purpose of This Project
+
+This project was created as a **learning exercise** to practice:
+- Basic web development
+- Asset management (images, paths)
+- Git & GitHub workflow
+- Static website deployment
+
+---
+
+## 📜 License
+
+This project is for educational purposes.
